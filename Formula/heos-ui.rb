@@ -1,8 +1,8 @@
 class HeosUi < Formula
   desc "Web UI and CLI for Denon/HEOS speakers"
   homepage "https://github.com/ezeql/heos-ui"
-  url "https://github.com/ezeql/heos-ui/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "24e1c8f3aa9b390d33f35aba5b54e12009fb7bbc0dce68f9a2f1eae3f62fd1cb"
+  url "https://github.com/ezeql/heos-ui/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "f0ba755b78a8c0eb7c64eb10caec2bd0421f681ab43b9b820178872c823efa12"
   license "Apache-2.0"
   head "https://github.com/ezeql/heos-ui.git", branch: "main"
 
