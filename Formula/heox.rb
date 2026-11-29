@@ -1,8 +1,8 @@
 class Heox < Formula
   desc "Native macOS app for Denon/HEOS speakers"
   homepage "https://github.com/ezeql/heox"
-  url "https://github.com/ezeql/heox/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "ee0c245d2d58571ed99f71afca6d57c19c37620e1ca10b4f654b799dc504b1d1"
+  url "https://github.com/ezeql/heox/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "94405f7f88de1f1170ac479a9d28a68a2ab9c66f82a0db07365d4f62a0d7396b"
   head "https://github.com/ezeql/heox.git", branch: "main"
 
   depends_on xcode: ["16.0", :build]
